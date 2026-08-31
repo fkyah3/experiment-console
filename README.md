@@ -1,3 +1,5 @@
+
+
 # Experiment Console（存档）
 
 **DeepSeek API 消息积木实验台——项目已归档。**
@@ -22,6 +24,7 @@
 | `分析报告/` | 漂移复现、根因确认、工程复盘 |
 | `存档报告/` | 各阶段实验原始数据 |
 | `github回复/` | Issue #1255 完整讨论记录 |
+| `opencode-provider/` | 最小 opencode Provider 源码，用于实验复现 |
 
 ## 完整讨论记录
 
